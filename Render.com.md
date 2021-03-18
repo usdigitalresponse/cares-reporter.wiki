@@ -2,7 +2,11 @@
 This project uses two products from Render.com: a web service and a PostgreSQL database.
 
 ### Web Service
-[Create a web service instance on Render.com](https://render.com/docs/deploy-node-express-app). The creation process walks you through connecting the new instance to your Github repo. Then, any time you commit to the repo, the instance automatically refreshes and relaunches.
+[Create a web service instance on Render.com](https://render.com/docs/deploy-node-express-app) by clicking on the New button. 
+
+![POSTGRES_URL](https://user-images.githubusercontent.com/2043732/111561652-cebd7680-8762-11eb-98c1-5ff18b034790.png)
+
+The creation process walks you through connecting the new instance to your Github repo. Then, any time you commit to the repo, the instance automatically refreshes and relaunches.
 
 ### Database
 Create a PostgreSQL database instance on Render, then copy its 'Internal connection string' into the POSTGRES_URL environment variable in the web service instance. 
