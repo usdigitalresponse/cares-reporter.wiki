@@ -1,2 +1,2 @@
-Functional Overview
-Setting up the server
+1. Functional Overview
+1. Setting up the server
