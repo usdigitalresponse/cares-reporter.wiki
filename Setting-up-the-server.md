@@ -2,8 +2,6 @@
 
 This project uses two products from Render.com: a web service and a PostgreSQL database. It also requires an account on Amazon Simple Email Service (SES).
 
-You can't access the server instance with SSH, but you can get a shell in your browser, and you can access the database directly with pg_dump, psql and knex.
-
 ### Web Service
 Render is tightly integrated with GitHub. It loads your web service directly from your GitHub repo. No need to provision a server or use Docker. [Create a web service instance on Render.com](https://render.com/docs/deploy-node-express-app) by clicking on the New button. 
 
@@ -29,3 +27,7 @@ The server restarts automatically when you commit to Github, and when you change
 1. Log in to your Render account.
 1. Select your web service.
 1. Select the "Manual Deploy" button.
+
+## Remote access to the instance:
+
+You can't access the server instance with SSH, but you can set environment variables in the Render UI, you can get a shell in your browser, and you can access the database directly with pg_dump, psql and knex. If you find it essential to download or upload a file to the server disk storage, consider using Magic Wormhole.
