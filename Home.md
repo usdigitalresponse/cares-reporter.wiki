@@ -1,5 +1,7 @@
 ## Table of Contents
 
-1. [Functional overview](Functional-Overview)
-1. [Setting up the server](Setting-up-the-server)
-1. [Tech stack summary](Tech-stack-summary)
+1. [Functional Overview](Functional-Overview)
+1. [Setting Up the Server](Setting-up-the-server)
+1. Render Web Service Tabs
+1. Render Database Page
+1. [Tech Stack Summary](Tech-stack-summary)
