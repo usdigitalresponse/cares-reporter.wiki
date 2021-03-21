@@ -60,7 +60,9 @@ Authorize users for this Render web service here.
 
 ### Metrics
 
-This is useful for troubleshooting. If you see it clipping in the CPU or Memory graphs, consider upgrading your Render account.
+This is useful for troubleshooting. If you see it clipping in the CPU or Memory graphs, consider upgrading your Render Plan in the Settings tab.
 
 ### Settings
+
+This is where you change your plan to increase memory or CPU capacity, and where you specify which branch of the GitHub repo to trigger deployments on. There are several other useful settings here for you to explore.
 
