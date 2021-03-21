@@ -45,6 +45,7 @@ All versions of the agency/project spreadsheets are stored here.
 VALIDATION_TEMPLATE
 
 This template contains the permitted values for the dropdown fields and the tab names for the uploaded agency/project spreadsheets.
+
 ### Shell
 ### PRs
 ### Sharing
