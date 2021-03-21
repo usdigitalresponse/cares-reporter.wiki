@@ -47,7 +47,20 @@ VALIDATION_TEMPLATE
 This template contains the permitted values for the dropdown fields and the tab names for the uploaded agency/project spreadsheets.
 
 ### Shell
+
+This is just a bash shell for the server instance. You can't SSH to the server, so this is the only shell you can use for it. If you need to transfer files up or down, consider using Magic Wormhole. You can't install it with apt-get, but you can use pip to install it on both the Render server and your development system.
+
 ### PRs
+
+This tab just shows what's happening on GitHub.
+
 ### Sharing
+
+Authorize users for this Render web service here.
+
 ### Metrics
+
+This is useful for troubleshooting. If you see it clipping in the CPU or Memory graphs, consider upgrading your Render account.
+
 ### Settings
+
