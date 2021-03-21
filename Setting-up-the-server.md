@@ -20,6 +20,10 @@ Then copy its 'Internal connection string' into the POSTGRES_URL environment var
 ## Amazon SES
 This app uses Amazon SES to authenticate users on login. You need to populate the environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and SES_REGION for this. You also need to populate the NOTIFICATIONS_EMAIL environment variable with your return address.
 
+## How to add a User
+
+Add users in the Users tab in the Cares-Reporter web UI.
+
 ## How to restart the server:
 
 The server restarts automatically when you commit to Github, and when you change an environment variable in the Render UI. You can also force it to restart manually:
