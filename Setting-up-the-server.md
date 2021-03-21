@@ -22,7 +22,7 @@ This app uses Amazon SES to authenticate users on login. You need to populate th
 
 ## How to add a User
 
-Add users in the Users tab in the Cares-Reporter web UI.
+Add yourself as an admin with a Knex seed in the source code, then you can add users in the Users tab in the Cares-Reporter web UI.
 
 ## How to restart the server:
 
