@@ -2,7 +2,7 @@
 
 1. [Functional Overview](Functional-Overview)
 1. [Setting Up the Server](Setting-up-the-server)
-1. [Render Web Service Tabs](Render_Web_Service_Tabs)
+1. [Render Web Service Tabs](Render-Web-Service-Tabs)
 1. Render Database Page
 1. Remote access to PostgeSQL
 1. [Tech Stack Summary](Tech-stack-summary)
