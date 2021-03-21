@@ -1,7 +1,7 @@
 ### Info
 ![render database info tab](https://user-images.githubusercontent.com/2043732/111923780-cde05980-8a6e-11eb-9f9b-3de7834f8966.png)
 
-The most helpful things on this page are the External Connection String and the PSQL command. These are discussed [here].
+The most helpful things on this page are the External Connection String and the PSQL command. These are discussed [here](Remote-access-to-PostgeSQL).
 
 ### Metrics
 These are similar graphs to the ones on the web services page.
