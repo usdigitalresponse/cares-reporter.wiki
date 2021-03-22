@@ -31,8 +31,8 @@ If you prefer to perform a restore without any error messages, you will need to 
 1. Delete everything in the file except the COPY commands.
 1. Paste this into the top of the file:
 
-`delete from access_tokens;`<br>
-`delete from uploads;`<br>
+`delete from access_tokens;<br>
+delete from uploads;`<br>
 
 delete from period_summaries;
 
