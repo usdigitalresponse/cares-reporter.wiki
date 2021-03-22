@@ -28,7 +28,7 @@ The recommended (simple) way to restore a database according to the customer sup
 This will result in pages of error messages, which you should ignore. 
 
 If you prefer to perform a restore without any error messages, you will need to unzip the dump file and edit it considerably.
-1. Delete everything in the file except the COPY commands.
+1. Delete everything in the file except the COPY commands and their data.
 1. Paste this into the top of the file:
 ```
 delete from access_tokens;
