@@ -19,8 +19,13 @@ Install pg_dump on your local system, then you can use it to dump the remote dat
 This is tricky or simple, depending on your tolerance for a blizzard of error messages.
 
 The recommended way to restore a database according to the customer support line at Render.com is to pipe a dump file from your system up to the remote database using psql like this:
-1. use psql to drop the tables you wish to restore, e.g. "drop table test_table;"
-1. Download a backup file from the Backups tab, then restore it file by:
+
+1. Use psql to drop the tables you wish to restore, e.g. "drop table test_table;"
+1. Download a backup file from the Backups tab, then restore it by:
 
 `$ gzip -dc 2021-01-15T06_33Z.sql.gz  | PGPASSWORD=XXX psql -h oregon-postgres.render.com -U XXX_user test_database`
+
+This will result in pages of error messages, which you should ignore. The databases of interest are listed in the 
+
+If you prefer to perform a restore without any error messages, you will need to unzip the dump file and edit it considerably.
 
