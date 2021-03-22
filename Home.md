@@ -4,6 +4,6 @@
 1. [Setting Up the Server](Setting-up-the-server)
 1. [Render Web Service Tabs](Render-Web-Service-Tabs)
 1. [Render Database Tabs](Render-Database-Tabs)
-1. [Remote access to PostgeSQL](Remote-access-to-PostgeSQL)
+1. [Remote access to PostgreSQL](Remote-access-to-PostgreSQL)
 1. [Tech Stack Summary](Tech-stack-summary)
 1. Troubleshooting
