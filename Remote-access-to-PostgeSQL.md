@@ -42,13 +42,13 @@ delete from subrecipients;
 delete from application_settings;
 delete from reporting_periods;  
 ```
-1. Then reorder the COPY commands into the reverse of this order, so the first COPY command will be `reporting_periods` and the last will be `access_tokens`.
+3. Then reorder the COPY commands into the reverse of this order, so the first COPY command will be `reporting_periods` and the last will be `access_tokens`.
 
-1. Then pipe the resulting SQL file into psql:
+4. Then pipe the resulting SQL file into psql:
 
 `$ <psql command> < editeddumpfilename.sql`
 
-1. At this point the auto-increment fields will still be messed up. You can fix them one at a time with:
+5. At this point the auto-increment fields will still be messed up. You can fix them one at a time with:
 
 `SELECT setval('uploads_id_seq', (SELECT MAX(id) FROM uploads));`
 
