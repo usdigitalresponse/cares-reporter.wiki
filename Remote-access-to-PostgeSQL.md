@@ -13,3 +13,14 @@ Install psql on your local system, then you can connect a psql command line sess
 Install pg_dump on your local system, then you can use it to dump the remote database into your local system using the "External Connection String" from the Render.com database admin user interface (see illustration above). Note that when you paste this string into your command line, you need to add ?ssl=true at the end of it, so your command will look like this:
 
 `$ pg_dump <External Connection String>?ssl=true > dumpfilename.sql`
+
+### How to restore the database from a dump file
+
+This is tricky or simple, depending on your tolerance for a blizzard of error messages.
+
+The recommended way to restore a database according to the customer support line at Render.com is to pipe a dump file from your system up to the remote database using psql like this:
+1. use psql to drop the tables you wish to restore, e.g. "drop table test_table;"
+1. Download a backup file from the Backups tab, then restore it file by:
+
+`$ gzip -dc 2021-01-15T06_33Z.sql.gz  | PGPASSWORD=XXX psql -h oregon-postgres.render.com -U XXX_user test_database`
+
