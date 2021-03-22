@@ -31,15 +31,15 @@ If you prefer to perform a restore without any error messages, you will need to 
 1. Delete everything in the file except the COPY commands.
 1. Paste this into the top of the file:
 
-`delete from access_tokens;  
-delete from uploads;  
-delete from period_summaries;  
-delete from documents;  
-delete from projects;  
-delete from users;  
-delete from agencies;  
-delete from subrecipients;  
-delete from application_settings;  
-delete from reporting_periods;  
-`
+    delete from access_tokens;  
+    delete from uploads;  
+    delete from period_summaries;  
+    delete from documents;  
+    delete from projects;  
+    delete from users;  
+    delete from agencies;  
+    delete from subrecipients;  
+    delete from application_settings;  
+    delete from reporting_periods;  
+
 
