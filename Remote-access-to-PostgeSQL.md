@@ -33,13 +33,13 @@ If you prefer to perform a restore without any error messages, you will need to 
 ```
 delete from access_tokens;
 delete from uploads;
-    delete from period_summaries;  
-    delete from documents;  
-    delete from projects;  
-    delete from users;  
-    delete from agencies;  
-    delete from subrecipients;  
-    delete from application_settings;  
-    delete from reporting_periods;  
+delete from period_summaries;
+delete from documents;
+delete from projects;
+delete from users;
+delete from agencies;
+delete from subrecipients;
+delete from application_settings;
+delete from reporting_periods;  
 ```
 
