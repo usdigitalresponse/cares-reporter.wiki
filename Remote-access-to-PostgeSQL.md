@@ -30,7 +30,9 @@ This will result in pages of error messages, which you should ignore. The databa
 If you prefer to perform a restore without any error messages, you will need to unzip the dump file and edit it considerably.
 1. Delete everything in the file except the COPY commands.
 1. Paste this into the top of the file:
+
 `delete from access_tokens;`
+
 `delete from uploads;`
 
 delete from period_summaries;
