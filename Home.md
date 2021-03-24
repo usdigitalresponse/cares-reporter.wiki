@@ -6,4 +6,5 @@
 1. [Render Database Tabs](Render-Database-Tabs)
 1. [Remote access to PostgreSQL](Remote-access-to-PostgreSQL)
 1. [Tech Stack Summary](Tech-stack-summary)
+1. [Forking the Github repo](Forking-the-Github-repo)
 1. [Troubleshooting](Troubleshooting)
