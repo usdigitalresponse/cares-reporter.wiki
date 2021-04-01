@@ -22,7 +22,7 @@ This app uses Amazon SES to authenticate users on login. You need to populate th
 
 ## How to add a User
 
-The first admin user is added by a developer with a Knex seed in the source code, then that user can add other users in the Users tab in the Cares-Reporter web UI.
+The first admin user can be added with an environment variable (INITIAL_ADMIN_EMAILS) or with a Knex seed in the source code, then that user can add other users in the Users tab in the Cares-Reporter web UI.
 
 ## How to restart the server:
 
