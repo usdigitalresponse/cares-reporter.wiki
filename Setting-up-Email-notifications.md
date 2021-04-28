@@ -20,7 +20,7 @@ To use Nodemailer, allocate a new client account on your email system (for examp
 
 1. Verify that email for SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
 
-1. Generate the IAM credentials for sending email (these will be the `SES\_REGION`, the `AWS\_ACCESS\_KEY\_ID` and the `AWS\_SECRET\_ACCESS_KEY` in the Render Service Environment).
+1. Generate the IAM credentials for sending email (these will be the `SES\_REGION`, the `AWS\_ACCESS\_KEY\_ID` and the `AWS\_SECRET\_ACCESS_KEY` in the Environment tab of the Render.com dashboard).
 
 1. Submit an AWS customer support ticket to move the account out of SES Sandbox mode.
 
