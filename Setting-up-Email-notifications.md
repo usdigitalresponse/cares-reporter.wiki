@@ -18,7 +18,7 @@ To use Nodemailer, allocate a new client account on your organization's email sy
 
 1. Allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from: the `NOTIFICATIONS_EMAIL` in the Environment tab of the Render.com dashboard.
 
-1. Verify that email for SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
+1. Verify that email with SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
 
 1. Generate the IAM credentials for sending email (these will be the `SES\_REGION`, the `AWS\_ACCESS\_KEY\_ID` and the `AWS\_SECRET\_ACCESS_KEY` in the Environment tab of the Render.com dashboard).
 
