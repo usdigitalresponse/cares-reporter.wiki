@@ -28,4 +28,4 @@ To use Nodemailer, allocate a new client account on your email system (for examp
 
 1. White-list this IP address on your enterprise spam filter.
 
-1. Once those tickets are resolved, enter the credentials and email address in the Environment tab of the Render.com dashboard.
+1. Once the AWS support tickets are resolved, enter the credentials and email address in the Environment tab of the Render.com dashboard.
