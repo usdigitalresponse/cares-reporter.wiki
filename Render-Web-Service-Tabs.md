@@ -12,9 +12,9 @@ We store the uploaded spreadsheets at the disk location specified here: 'Uploads
 ### Environment
 The project configuration is specified here:
 
-    `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `SES_REGION`, `NOTIFICATIONS_EMAIL` these are for the login authentication.
+`AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `SES_REGION`, `NOTIFICATIONS_EMAIL` these are for the login authentication.
 
-    `COOKIE_SECRET` This is just a nonce - you can put anything there.
+`COOKIE_SECRET` This is just a nonce - you can put anything there.
 
     `POSTGRES_URL` This the PostgreSQL instance at Render.com for this web service.
 
