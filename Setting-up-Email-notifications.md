@@ -4,21 +4,23 @@ There are two alternative methods for email notification. Only one needs to be s
 
 ## How to set up Nodemailer
 
-To use Nodemailer, allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from. Then add the following keys to the Environment tab in the Render.com dashboard: 
+1. Allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from.
 
-`NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications
+1. Add the following keys to the Environment tab in the Render.com dashboard: 
 
-`NOTIFICATIONS_EMAIL_PW` - this is the password for the `From:` address
+    `NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications, e.g. cares-reporter@omb.mystate.gov
 
-`NODEMAILER_HOST` - your organizational email system host, e.g. "smtp.omb.mystate.gov"
+    `NOTIFICATIONS_EMAIL_PW` - this is the password for the `From:` address
 
-`NODEMAILER_PORT` e.g. 465
+    `NODEMAILER_HOST` - your organizational email system host, e.g. "smtp.omb.mystate.gov"
+
+    `NODEMAILER_PORT` e.g. 465
 
 ## How to set up AWS-SES
 
-1. Allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from: the `NOTIFICATIONS_EMAIL` in the Environment tab of the Render.com dashboard.
+1. Allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from.
 
-1. Verify that email with SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
+1. Verify the email address of your new `From:` account with SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
 
 1. Generate the IAM credentials for sending email.
 
@@ -28,9 +30,9 @@ To use Nodemailer, allocate a new client account on your organization's email sy
 
 1. White-list this IP address on your enterprise spam filter.
 
-1. Once the AWS support tickets are resolved, enter the email address and IAM credentials in the Environment tab of the Render.com dashboard:
+1. Once the AWS support tickets are resolved, add the following keys to the Environment tab of the Render.com dashboard:
 
-    `NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications
+    `NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications, e.g. cares-reporter@omb.mystate.gov
 
     `SES\_REGION`
 
