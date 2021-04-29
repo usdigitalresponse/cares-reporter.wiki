@@ -12,39 +12,23 @@ We store the uploaded spreadsheets at the disk location specified here: 'Uploads
 ### Environment
 The project configuration is specified here:
 
-AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, SES_REGION, NOTIFICATIONS_EMAIL: these are for the login authentication.
+    `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `SES_REGION`, `NOTIFICATIONS_EMAIL` these are for the login authentication.
 
-COOKIE_SECRET
+    `COOKIE_SECRET` This is just a nonce - you can put anything there.
 
-This is just a nonce - you can put anything there.
+    `POSTGRES_URL` This the PostgreSQL instance at Render.com for this web service.
 
-POSTGRES_URL
+    `REPORTING_TEMPLATE` This is just a default - an admin user can change the reporting template in the Reporting Periods tab of the Cares-Reporter UI.
 
-This the PostgreSQL instance at Render.com for this web service.
+    `SITE_URL` This is the public URL at which Render exposes this service.
 
-REPORTING_TEMPLATE
+    `TREASURY_DIRECTORY` This is where all the versions of the quarterly Treasury Reports and Audit Reports are stored.
 
-This is just a default - an admin user can change the reporting template in the Reporting Periods tab of the Cares-Reporter UI.
+    `TREASURY_TEMPLATE` This xlsx template contains the tab names and column names for the output Treasury Reports.
 
-SITE_URL
+    `UPLOAD_DIRECTORY` All versions of the agency/project spreadsheets are stored here.
 
-This is the public URL at which Render exposes this service.
-
-TREASURY_DIRECTORY
-
-This is where all the versions of the quarterly Treasury Reports and Audit Reports are stored.
-
-TREASURY_TEMPLATE
-
-This xlsx template contains the tab names and column names for the output Treasury Reports.
-
-UPLOAD_DIRECTORY
-
-All versions of the agency/project spreadsheets are stored here.
-
-VALIDATION_TEMPLATE
-
-This template contains the permitted values for the dropdown fields and the tab names for the uploaded agency/project spreadsheets.
+    `VALIDATION_TEMPLATE` This template contains the permitted values for the dropdown fields and the tab names for the uploaded agency/project spreadsheets.
 
 ### Shell
 
