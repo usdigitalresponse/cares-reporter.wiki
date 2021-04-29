@@ -21,7 +21,7 @@ This is tricky or simple, depending on your tolerance for a blizzard of error me
 The recommended (simple) way to restore a database according to the customer support line at Render.com is to pipe a dump file from your system up to the remote database using psql like this:
 
 1. Use psql to drop all the tables you wish to restore, e.g. "drop table test_table;" The tables of interest are listed below.
-1. Download a backup file from the Backups tab, then restore it by:
+1. Download a backup file from the Backups tab, then restore it by something like (substitute the right strings for the -dc, PASSWORD], -h and -U arguments):
 
 `$ gzip -dc 2021-01-15T06_33Z.sql.gz  | PGPASSWORD=XXX psql -h oregon-postgres.render.com -U XXX_user test_database`
 
