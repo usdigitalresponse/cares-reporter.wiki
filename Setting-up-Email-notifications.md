@@ -6,13 +6,13 @@ There are two alternative methods for email notification. Only one needs to be s
 
 To use Nodemailer, allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from. Then add the following keys to the Environment tab in the Render.com dashboard: 
 
-`NODEMAILER_HOST` - your organizational email system host, e.g. "smtp.omb.mystate.gov"
-
-`NODEMAILER_PORT` e.g. 465
-
 `NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications
 
 `NOTIFICATIONS_EMAIL_PW` - this is the password for the `From:` address
+
+`NODEMAILER_HOST` - your organizational email system host, e.g. "smtp.omb.mystate.gov"
+
+`NODEMAILER_PORT` e.g. 465
 
 ## How to set up AWS-SES
 
@@ -28,7 +28,7 @@ To use Nodemailer, allocate a new client account on your organization's email sy
 
 1. White-list this IP address on your enterprise spam filter.
 
-1. Once the AWS support tickets are resolved, enter the IAM credentials and email address in the Environment tab of the Render.com dashboard:
+1. Once the AWS support tickets are resolved, enter the email address and IAM credentials in the Environment tab of the Render.com dashboard:
 
     `NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications
 
