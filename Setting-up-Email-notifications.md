@@ -20,9 +20,9 @@ There are two alternative methods for email notification. Only one needs to be s
 
 1. Allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from.
 
-1. Verify the email address of your new `From:` account with SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
+1. Set up a SES account at AWS ([Amazon documentation] (https://docs.aws.amazon.com/ses/latest/dg/setting-up.html))
 
-1. Generate the IAM credentials for sending email.
+1. Verify the email address of your new `From:` account with SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
 
 1. Submit an AWS customer support ticket to move the account out of SES Sandbox mode.
 
