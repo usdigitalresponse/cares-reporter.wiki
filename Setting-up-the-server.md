@@ -17,9 +17,6 @@ Then copy its 'Internal connection string' into the POSTGRES_URL environment var
 
 ![POSTGRES_URL](https://user-images.githubusercontent.com/2043732/111561024-c4e74380-8761-11eb-9e29-899896d10cb9.png)
 
-## Amazon SES
-This app uses Amazon SES to authenticate users on login. You need to populate the environment variables AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and SES_REGION for this. You also need to populate the NOTIFICATIONS_EMAIL environment variable with your return address.
-
 ## How to add a User
 
 The first admin user can be added with an environment variable (INITIAL_ADMIN_EMAILS) or with a Knex seed in the source code, then that user can add other users in the Users tab in the Cares-Reporter web UI.
