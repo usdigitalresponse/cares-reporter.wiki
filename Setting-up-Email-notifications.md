@@ -26,4 +26,6 @@ To use Nodemailer, allocate a new client account on your email system (for examp
 
 1. Submit a separate ticket to request a fixed IP address for SES.
 
+1. White-list this IP address on your enterprise spam filter.
+
 1. Once those tickets are resolved, enter the credentials and email address in the Environment tab of the Render.com dashboard.
