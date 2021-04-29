@@ -31,4 +31,4 @@ The server restarts automatically when you commit to Github, and when you change
 
 ## Remote access to the instance:
 
-You can't access the server instance with SSH, but you can set environment variables in the Render UI, you can get a shell in your browser, and you can access the database directly with pg_dump, psql and knex. If you find it essential to download or upload a file to the server disk storage, consider using Magic Wormhole.
+You can't access the server instance with SSH, but you can set environment variables in the Render UI, you can get a shell in your browser (using the Shell tab in the Render.com admin UI), and you can access the database directly with pg_dump, psql and knex (get the URLs from the Render.com admin UI). If you find it essential to download or upload a file to the server disk storage, consider using Magic Wormhole.
