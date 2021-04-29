@@ -12,7 +12,7 @@ There are two alternative methods for email notification. Only one needs to be s
 
     `NOTIFICATIONS_EMAIL_PW` - this is the password for the `From:` address
 
-    `NODEMAILER_HOST` - your organizational email system host, e.g. "smtp.omb.mystate.gov"
+    `NODEMAILER_HOST` - your organization's email system host, e.g. "smtp.omb.mystate.gov"
 
     `NODEMAILER_PORT` e.g. 465
 
