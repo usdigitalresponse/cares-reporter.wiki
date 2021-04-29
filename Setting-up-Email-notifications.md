@@ -4,7 +4,7 @@ There are two alternative methods for email notification. Only one needs to be s
 
 ## How to set up Nodemailer
 
-To use Nodemailer, allocate a new client account on your organization's email system (for example cares-reporter@mystate.gov). This is the From: account that notifications will be sent from. Then add the following keys to the Environment tab in the Render.com dashboard: 
+To use Nodemailer, allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from. Then add the following keys to the Environment tab in the Render.com dashboard: 
 
 `NODEMAILER_HOST - your organizational email system host, e.g. "smtp.omb.mystate.gov"`
 
@@ -16,7 +16,7 @@ To use Nodemailer, allocate a new client account on your organization's email sy
 
 ## How to set up AWS-SES
 
-1. Allocate a new client account on your organization's email system (for example cares-reporter@mystate.gov). This is the From: account that notifications will be sent from: the `NOTIFICATIONS_EMAIL` in the Environment tab of the Render.com dashboard.
+1. Allocate a new client account on your organization's email system (for example cares-reporter@omb.mystate.gov). This is the From: account that notifications will be sent from: the `NOTIFICATIONS_EMAIL` in the Environment tab of the Render.com dashboard.
 
 1. Verify that email for SES ([Amazon documentation](https://docs.aws.amazon.com/ses/latest/DeveloperGuide/verify-email-addresses-procedure.html)).
 
