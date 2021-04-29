@@ -3,11 +3,11 @@
 This project uses two products from Render.com: a web service and a PostgreSQL database.
 
 ### Web Service
-Render is tightly integrated with GitHub. It loads your web service directly from your GitHub repo. No need to provision a server or use Docker. [Create a web service instance on Render.com](https://render.com/docs/deploy-node-express-app) by clicking on the New button. 
+Render is tightly integrated with GitHub. It loads your web service directly from the GitHub repo. No need to provision a server or use Docker. [Create a web service instance on Render.com](https://render.com/docs/deploy-node-express-app) by clicking on the New button. 
 
 ![POSTGRES_URL](https://user-images.githubusercontent.com/2043732/111561652-cebd7680-8762-11eb-98c1-5ff18b034790.png)
 
-The creation process walks you through connecting the new instance to your Github repo. Then, any time you commit to the repo, the instance automatically refreshes and relaunches.
+The creation process walks you through connecting the new instance to the Github repo. Then, any time a new version is committed to the repo, the instance automatically refreshes and relaunches.
 
 ### Database
 Create a PostgreSQL database instance on Render:
