@@ -20,7 +20,7 @@ For email we use either AWS SES, or any regular client email account (like no-re
 ### The NPM dependencies of the API services are:
 
     "multer" - for multipart form uploads
-    "aws-sdk" - for SES for emails, using USDR's AWS account
+    "aws-sdk" - for SES for emails
 
     "date-fns" - for formatting dates
     "moment" - also for formatting dates
