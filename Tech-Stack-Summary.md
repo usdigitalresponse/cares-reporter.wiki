@@ -2,7 +2,7 @@ We use Render.com for hosting the server and database.
 
 The server is Node-based; it serves an API powered by Express and a front-end powered by Vue.
 
-We use AWS SES for email.
+For email we use either AWS SES, or any regular client email account (like no-reply@department.st.gov).
 
 ### The NPM dependencies of the API server are:
 
