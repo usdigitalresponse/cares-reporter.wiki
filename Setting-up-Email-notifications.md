@@ -8,9 +8,9 @@ There are two alternative methods for email notification. Only one needs to be s
 
 1. Add the following keys to the Environment tab in the Render.com dashboard: 
 
-    `NOTIFICATIONS_EMAIL` - this is the `From:` address for all notifications, e.g. cares-reporter@omb.mystate.gov
+    `NODEMAILER_EMAIL` - this is the `From:` address for all notifications, e.g. cares-reporter@omb.mystate.gov
 
-    `NOTIFICATIONS_EMAIL_PW` - this is the password for the `From:` address
+    `NODEMAILER_EMAIL_PW` - this is the password for the `From:` address
 
     `NODEMAILER_HOST` - your organization's email system host, e.g. "smtp.omb.mystate.gov"
 
